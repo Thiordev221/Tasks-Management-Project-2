@@ -1,3 +1,0 @@
-<div>
-    <h1>BIENVENU DANS VOTRE GESTIONNAIRE DE TACHES</h1>
-</div>

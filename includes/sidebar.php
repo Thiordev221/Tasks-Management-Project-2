@@ -4,14 +4,9 @@
                     <div class="sb-sidenav-menu">
                         <div class="nav">
                             <div class="sb-sidenav-menu-heading">Admin</div>
-                            <a class="nav-link" href="index.php?page=dashboard">
+                            <a class="nav-link" href="index.php?page=tableauDeBord">
                                 <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
                                 Tableau de bord
-                            </a>
-                            <div class="sb-sidenav-menu-heading">Utilisateurs</div>
-                            <a class="nav-link" href="index.php?page=indexUser">
-                                <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
-                                Gestion des utilisateurs
                             </a>
                             <div class="sb-sidenav-menu-heading">Tâches</div>
                             <a class="nav-link" href="index.php?page=indexTaches">
